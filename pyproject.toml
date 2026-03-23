@@ -1,0 +1,21 @@
+[project]
+name = "taxfolio-mcp"
+version = "0.1.0"
+description = "MCP server for taxfolio — tax-loss harvesting via LLM agents"
+readme = "README.md"
+license = "AGPL-3.0-only"
+requires-python = ">=3.10"
+authors = [{ name = "ajtgjmdjp" }]
+keywords = ["mcp", "taxfolio", "tax-loss-harvesting", "llm", "agent"]
+
+dependencies = [
+    "mcp>=1.0",
+    "taxfolio>=0.2.0",
+]
+
+[project.scripts]
+taxfolio-mcp = "taxfolio_mcp.server:main"
+
+[project.urls]
+Homepage = "https://github.com/ajtgjmdjp/taxfolio-mcp"
+Repository = "https://github.com/ajtgjmdjp/taxfolio-mcp"
